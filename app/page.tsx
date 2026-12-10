@@ -15,6 +15,14 @@ const navigation = [
   ["About", "#about"], ["Contact", "#contact"],
 ];
 
+const socialLinks = [
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61595136262773" },
+  { label: "WhatsApp", href: "https://api.whatsapp.com/send?phone=%2B201128663120" },
+  { label: "Instagram", href: "https://www.instagram.com/alphastone365/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/alpha-stone-a44604455/" },
+  { label: "Behance", href: "https://www.behance.net/alphastone" },
+];
+
 const services = [
   { title: "Web Applications", text: "Fast, secure web experiences tailored to the way your business works.", icon: Code2, color: "gold" },
   { title: "Mobile Apps", text: "Intuitive iOS and Android experiences that feel at home on every screen.", icon: Smartphone, color: "violet" },
@@ -212,6 +220,11 @@ function Portfolio() {
       </section>
     </main>
     <footer><div className="container footer-inner"><Brand /><p>© {new Date().getFullYear()} Alpha Stone.</p>
+      <nav className="footer-social" aria-label="Social media">
+        {socialLinks.map(({ label, href }) => (
+          <a key={label} className="story-link" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+        ))}
+      </nav>
       <a href="#home" className="story-link">Back to top <ArrowUpRight size={16} /></a></div></footer>
     <dialog ref={dialog} onClose={() => setProject(null)} aria-labelledby="project-title">
       {project && <><button type="button" className="icon-button close-dialog" onClick={() => dialog.current?.close()} aria-label="Close project details" autoFocus><X size={19} /></button>

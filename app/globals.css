@@ -115,6 +115,7 @@ h1 em { font-style: normal; color: var(--gold); background: linear-gradient(105d
 footer { border-top: 1px solid var(--line); padding-block: 1.3rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .85rem 1.4rem; }
 .footer-inner p { font-size: .82rem; color: var(--muted); }
+.footer-social { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
 
 dialog { position: fixed; width: min(480px, 100% - 2rem); padding: 2rem 1.5rem; border: 1px solid #eec47750; border-radius: var(--radius); background: #101822; color: var(--text); }
 dialog::backdrop { background: #020407c9; backdrop-filter: blur(5px); }
